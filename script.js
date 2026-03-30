@@ -1,6 +1,6 @@
 
 const puzzles=[
- {id:'p1',type:'code',title:'🧗 Klimroute',prompt:'Rummy009 klimt 1,7m - 0,4m + 2,3m - 0,6m. Hoeveel decimeters?',answer:'30'},
+ {id:'p1',type:'code',title:'🧗 Klimroute',prompt:'Brady klimt 1,7 m omhoog, zakt 0,4 m tijdens een traverse, klimt 2,3 m omhoog en glijdt vervolgens 0,6 m terug. Hoe hoog staat hij uiteindelijk? Voer de hoogte in decimeters in (1 meter = 10 dm).',answer:'30'},
  {id:'p2',type:'choice',title:'🥩 T-bone',prompt:'Waar bevindt zich de T-bone?',options:['In de borst','In de schouder','In de lende (short loin)','In de nek'],correct:2},
  {id:'p3',type:'order',title:'🎣 De Vangst',prompt:'Zet in volgorde:',items:['Uitgooien','Wachten','Dobber verdwijnt','Aanslaan','Binnenhalen'],correct:['Uitgooien','Wachten','Dobber verdwijnt','Aanslaan','Binnenhalen']},
  {id:'p4',type:'text',title:'🐘 Raadsel',prompt:'Ik heb een slurf... Wat ben ik?',answer:'olifant'},
