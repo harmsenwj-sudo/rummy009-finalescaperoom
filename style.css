@@ -1,0 +1,11 @@
+
+body{margin:0;font-family:Arial;background:#0d0f1a;color:white}
+.game-header{padding:20px;background:#14172b;text-align:center}
+.progress{width:90%;margin:10px auto;background:#333;height:8px;border-radius:4px}
+#progress-bar{width:0%;height:100%;background:#4ade80;transition:.4s}
+.card{background:#1c2035;padding:20px;margin:20px auto;max-width:600px;border-radius:14px;box-shadow:0 0 20px rgba(0,0,0,.4)}
+.option{background:#252a41;padding:12px;border-radius:8px;margin:8px 0;cursor:grab}
+.option.dragging{opacity:.5}
+.btn{padding:10px 16px;border:none;border-radius:8px;font-weight:bold;cursor:pointer}
+.btn-primary{background:#4ade80;color:#000}
+input{width:100%;padding:10px;margin-top:10px;border-radius:8px;border:none}
